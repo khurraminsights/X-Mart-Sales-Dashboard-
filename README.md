@@ -1,8 +1,17 @@
-# Uncovering Opportunities & Driving Profit through Sales Analytics (2020–2022)
+# X-Mart · Sales and profitability, 2020–2022
+
+The dashboard covers 5,095 transactions. Compare categories and brands within a region, then check transaction volume before interpreting differences between supervisors.
+
+[Portfolio](https://khurraminsights.github.io/Portfolio-/) · [Project index](https://github.com/khurraminsights/Portfolio-)
+
+## Project files
+
+- [x mart sales dashboard.pbix](./x%20mart%20sales%20dashboard.pbix)
+
+Download the PBIX file and open it in Power BI Desktop. Explore the saved report before refreshing. Refreshing may require local data paths.
 
 ![xmart](https://github.com/user-attachments/assets/f3982c27-e2a1-4320-a60b-04832d5840a8)
 
-# 🛍️ X-Mart Sales Analysis Dashboard (2020–2022)
 
 ## 📊 Project Overview
 
@@ -110,12 +119,3 @@ This analysis simulates what a **Business Intelligence Analyst** would deliver t
 | 🧾 Reporting         | Automate monthly reports using this dashboard template      |
 
 ---
-
-## 📁 Project Files
-
-
-
-
-
-
-
